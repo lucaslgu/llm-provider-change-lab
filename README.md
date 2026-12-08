@@ -2,6 +2,10 @@
 
 When a language-model provider changes its API, which parts of a teaching-material service need to change to preserve its public contract?
 
+The original MBA capstone showed that the service could switch LLM providers through configuration and a restart while keeping the teaching-material use case intact. This pilot compares that design with direct integration and measures which files and layers change when a team adds a provider or adapts to a new response format.
+
+[Try the public API](https://llm-provider-change-lab.onrender.com/docs) · [Read the pilot report](https://llm-provider-change-lab.onrender.com/report)
+
 ```sh
 make reproduce
 ```
