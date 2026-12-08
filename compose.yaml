@@ -1,0 +1,14 @@
+services:
+  pilot:
+    build: .
+    init: true
+    command: ["python", "-m", "lab.pilot", "--engine", "k6"]
+    volumes:
+      - ./results:/app/results
+  demo:
+    build: .
+    init: true
+    environment:
+      PORT: "8000"
+    ports:
+      - "127.0.0.1:8000:8000"
