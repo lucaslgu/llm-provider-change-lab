@@ -66,3 +66,7 @@ curl -s http://localhost:8000/generate -H 'Content-Type: application/json' \
 ```
 
 The native service entry point is `python -m lab.demo`; it respects `PORT`. Routes include `/health`, `/generate` and `/report` (the recorded pilot). For a Render web service, use the repository Dockerfile and set the health path to `/health`. The benchmark runs separately in CI, so public requests cannot start benchmark jobs. The GitHub Actions workflow runs `make reproduce` on pushes to main or by manual dispatch and retains the evidence.
+
+## License
+
+The original code in this repository is licensed under the MIT License. See [LICENSE](LICENSE). Third-party components retain their own licenses.
