@@ -56,6 +56,8 @@ make native PYTHON=python
 
 ## Interactive demo and hosting
 
+The public demo runs on Render’s free plan, so the first request after a period of inactivity can take about a minute while the service starts.
+
 Run `make demo` and open `http://localhost:8000/docs`. The default demo serves the repaired ports variant and the two local simulators. Set `LAB_VARIANT=direct` when starting the Python demo to run the direct variant. Try:
 
 ```sh
