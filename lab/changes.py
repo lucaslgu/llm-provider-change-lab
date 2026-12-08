@@ -43,7 +43,7 @@ def measure(out):
                 (out / f"{variant}-{stage}.diff").write_text("".join(patch))
                 old = new
     with (out / "changes.csv").open("w", newline="") as handle:
-        writer = csv.DictWriter(handle, fieldnames=list(rows[0]))
+        writer = csv.DictWriter(handle, fieldnames=list(rows[0]), lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
     return rows

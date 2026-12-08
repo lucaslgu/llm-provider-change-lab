@@ -3,7 +3,11 @@ import { Trend } from 'k6/metrics';
 
 const samples = new Trend('lab_request_ms', true);
 const topics = JSON.parse(__ENV.TOPICS);
-export const options = { vus: 1, iterations: topics.length, maxDuration: '2m' };
+export const options = {
+    scenarios: {
+        pilot: {executor: 'shared-iterations', vus: 1, iterations: topics.length, maxDuration: '2m'},
+    },
+};
 
 export default function () {
     const topic = topics[__ITER];
@@ -16,7 +20,7 @@ export default function () {
     let cause = 'unexpected';
     try {
         const data = response.json();
-        if (response.status === 200 && data.material === topic) {
+        if (response.status === 200 && data.material === topic && Object.keys(data).length === 1) {
             cause = 'valid';
         } else {
             cause = typeof data.detail === 'string' ? data.detail : data.detail.cause;

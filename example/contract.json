@@ -1,0 +1,118 @@
+[
+  {
+    "variant": "direct",
+    "stage": "initial",
+    "wire": "b1",
+    "provider": "a",
+    "cases": 3,
+    "observed": 200,
+    "body": {
+      "material": "Energia solar"
+    }
+  },
+  {
+    "variant": "ports",
+    "stage": "initial",
+    "wire": "b1",
+    "provider": "a",
+    "cases": 3,
+    "observed": 200,
+    "body": {
+      "material": "Energia solar"
+    }
+  },
+  {
+    "variant": "direct",
+    "stage": "add_b",
+    "wire": "b1",
+    "provider": "a",
+    "cases": 3,
+    "observed": 200,
+    "body": {
+      "material": "Energia solar"
+    }
+  },
+  {
+    "variant": "ports",
+    "stage": "add_b",
+    "wire": "b1",
+    "provider": "a",
+    "cases": 3,
+    "observed": 200,
+    "body": {
+      "material": "Energia solar"
+    }
+  },
+  {
+    "variant": "direct",
+    "stage": "select_b",
+    "wire": "b1",
+    "provider": "b",
+    "cases": 3,
+    "observed": 200,
+    "body": {
+      "material": "Energia solar"
+    }
+  },
+  {
+    "variant": "ports",
+    "stage": "select_b",
+    "wire": "b1",
+    "provider": "b",
+    "cases": 3,
+    "observed": 200,
+    "body": {
+      "material": "Energia solar"
+    }
+  },
+  {
+    "variant": "direct",
+    "stage": "select_b",
+    "wire": "b2",
+    "provider": "b",
+    "cases": 3,
+    "observed": 502,
+    "body": {
+      "detail": {
+        "cause": "upstream_schema",
+        "reason": "expected non-empty text"
+      }
+    }
+  },
+  {
+    "variant": "ports",
+    "stage": "select_b",
+    "wire": "b2",
+    "provider": "b",
+    "cases": 3,
+    "observed": 502,
+    "body": {
+      "detail": {
+        "cause": "upstream_schema",
+        "reason": "expected non-empty text"
+      }
+    }
+  },
+  {
+    "variant": "direct",
+    "stage": "adapt_b",
+    "wire": "b2",
+    "provider": "b",
+    "cases": 3,
+    "observed": 200,
+    "body": {
+      "material": "Energia solar"
+    }
+  },
+  {
+    "variant": "ports",
+    "stage": "adapt_b",
+    "wire": "b2",
+    "provider": "b",
+    "cases": 3,
+    "observed": 200,
+    "body": {
+      "material": "Energia solar"
+    }
+  }
+]

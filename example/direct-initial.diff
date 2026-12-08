@@ -1,0 +1,30 @@
+--- /dev/null
++++ b/config.json
+@@ -0,0 +1 @@
++{"provider":"a"}
+--- /dev/null
++++ b/setup_variant.py
+@@ -0,0 +1,6 @@
++from workflow import generate
++from functools import partial
++
++
++def build(transport):
++    return partial(generate, transport)
+--- /dev/null
++++ b/wire.py
+@@ -0,0 +1,5 @@
++from lab.common import text_field
++
++
++def parse_a(payload):
++    return text_field(payload, "answer")
+--- /dev/null
++++ b/workflow.py
+@@ -0,0 +1,6 @@
++from wire import parse_a
++
++
++async def generate(transport, topic, scenario):
++    payload = await transport.request("a", topic, scenario)
++    return parse_a(payload)

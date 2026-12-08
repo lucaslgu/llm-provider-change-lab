@@ -1,0 +1,40 @@
+--- /dev/null
++++ b/config.json
+@@ -0,0 +1 @@
++{"provider":"a"}
+--- /dev/null
++++ b/provider_a.py
+@@ -0,0 +1,10 @@
++from lab.common import text_field
++
++
++class ProviderA:
++    def __init__(self, transport):
++        self.transport = transport
++
++    async def complete(self, topic, scenario):
++        payload = await self.transport.request("a", topic, scenario)
++        return text_field(payload, "answer")
+--- /dev/null
++++ b/setup_variant.py
+@@ -0,0 +1,8 @@
++from functools import partial
++
++from provider_a import ProviderA
++from workflow import generate
++
++
++def build(transport):
++    return partial(generate, ProviderA(transport))
+--- /dev/null
++++ b/workflow.py
+@@ -0,0 +1,9 @@
++from typing import Protocol
++
++
++class LLMProvider(Protocol):
++    async def complete(self, topic: str, scenario: str) -> str: ...
++
++
++async def generate(provider: LLMProvider, topic: str, scenario: str) -> str:
++    return await provider.complete(topic, scenario)

@@ -1,0 +1,34 @@
+--- /dev/null
++++ b/provider_b.py
+@@ -0,0 +1,14 @@
++from lab.common import text_field
++
++
++class ProviderB:
++    def __init__(self, transport):
++        self.transport = transport
++
++    async def complete(self, topic, scenario):
++        payload = await self.transport.request("b", topic, scenario)
++        return parse_b(payload)
++
++
++def parse_b(payload):
++    return text_field(payload, "text")
+--- a/setup_variant.py
++++ b/setup_variant.py
+@@ -1,8 +1,13 @@
++import json
+ from functools import partial
++from pathlib import Path
+ 
+ from provider_a import ProviderA
++from provider_b import ProviderB
+ from workflow import generate
+ 
+ 
+ def build(transport):
+-    return partial(generate, ProviderA(transport))
++    provider = json.loads(Path(__file__).with_name("config.json").read_text())["provider"]
++    adapter = {"a": ProviderA, "b": ProviderB}[provider](transport)
++    return partial(generate, adapter)

@@ -1,0 +1,38 @@
+--- a/setup_variant.py
++++ b/setup_variant.py
+@@ -1,6 +1,10 @@
++import json
++from functools import partial
++from pathlib import Path
++
+ from workflow import generate
+-from functools import partial
+ 
+ 
+ def build(transport):
+-    return partial(generate, transport)
++    provider = json.loads(Path(__file__).with_name("config.json").read_text())["provider"]
++    return partial(generate, transport, provider)
+--- a/wire.py
++++ b/wire.py
+@@ -3,3 +3,7 @@
+ 
+ def parse_a(payload):
+     return text_field(payload, "answer")
++
++
++def parse_b(payload):
++    return text_field(payload, "text")
+--- a/workflow.py
++++ b/workflow.py
+@@ -1,6 +1,6 @@
+-from wire import parse_a
++from wire import parse_a, parse_b
+ 
+ 
+-async def generate(transport, topic, scenario):
+-    payload = await transport.request("a", topic, scenario)
+-    return parse_a(payload)
++async def generate(transport, provider, topic, scenario):
++    payload = await transport.request(provider, topic, scenario)
++    return {"a": parse_a, "b": parse_b}[provider](payload)

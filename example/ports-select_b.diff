@@ -1,0 +1,5 @@
+--- a/config.json
++++ b/config.json
+@@ -1 +1 @@
+-{"provider":"a"}
++{"provider":"b"}

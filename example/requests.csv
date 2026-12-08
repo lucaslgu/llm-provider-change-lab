@@ -1,0 +1,161 @@
+repetition,variant,scenario,index,topic,status,outcome,elapsed_ms
+1,direct,nominal,0,Energia solar,200,valid,51.9139
+1,direct,nominal,1,Energia solar,200,valid,51.9702
+1,direct,nominal,2,Fotossíntese,200,valid,52.0047
+1,direct,nominal,3,Energia solar,200,valid,51.8983
+1,direct,nominal,4,Energia solar,200,valid,51.9604
+1,direct,nominal,5,Energia solar,200,valid,52.0033
+1,direct,nominal,6,Energia solar,200,valid,51.9744
+1,direct,nominal,7,Energia solar,200,valid,51.9668
+1,direct,nominal,8,Energia solar,200,valid,52.09
+1,direct,nominal,9,Energia solar,200,valid,51.8661
+1,direct,rate_limit,0,Energia solar,502,upstream_rate_limit,43.9037
+1,direct,rate_limit,1,Energia solar,502,upstream_rate_limit,43.9924
+1,direct,rate_limit,2,Fotossíntese,502,upstream_rate_limit,43.9577
+1,direct,rate_limit,3,Energia solar,502,upstream_rate_limit,47.982
+1,direct,rate_limit,4,Energia solar,502,upstream_rate_limit,43.984
+1,direct,rate_limit,5,Energia solar,502,upstream_rate_limit,43.9443
+1,direct,rate_limit,6,Energia solar,502,upstream_rate_limit,44.0128
+1,direct,rate_limit,7,Energia solar,502,upstream_rate_limit,43.9463
+1,direct,rate_limit,8,Energia solar,502,upstream_rate_limit,43.972
+1,direct,rate_limit,9,Energia solar,502,upstream_rate_limit,43.9509
+1,direct,malformed,0,Energia solar,502,upstream_schema,44.0103
+1,direct,malformed,1,Energia solar,502,upstream_schema,43.9638
+1,direct,malformed,2,Fotossíntese,502,upstream_schema,43.9741
+1,direct,malformed,3,Energia solar,502,upstream_schema,44.0112
+1,direct,malformed,4,Energia solar,502,upstream_schema,43.9457
+1,direct,malformed,5,Energia solar,502,upstream_schema,47.9654
+1,direct,malformed,6,Energia solar,502,upstream_schema,43.9775
+1,direct,malformed,7,Energia solar,502,upstream_schema,44.0017
+1,direct,malformed,8,Energia solar,502,upstream_schema,43.9225
+1,direct,malformed,9,Energia solar,502,upstream_schema,44.0166
+1,direct,timeout,0,Energia solar,504,upstream_timeout,244.0024
+1,direct,timeout,1,Energia solar,504,upstream_timeout,247.9529
+1,direct,timeout,2,Fotossíntese,504,upstream_timeout,243.9449
+1,direct,timeout,3,Energia solar,504,upstream_timeout,243.9806
+1,direct,timeout,4,Energia solar,504,upstream_timeout,248.0115
+1,direct,timeout,5,Energia solar,504,upstream_timeout,243.9137
+1,direct,timeout,6,Energia solar,504,upstream_timeout,248.0404
+1,direct,timeout,7,Energia solar,504,upstream_timeout,247.9567
+1,direct,timeout,8,Energia solar,504,upstream_timeout,243.9696
+1,direct,timeout,9,Energia solar,504,upstream_timeout,247.9982
+1,ports,nominal,0,Energia solar,200,valid,51.9838
+1,ports,nominal,1,Energia solar,200,valid,51.9963
+1,ports,nominal,2,Fotossíntese,200,valid,51.9312
+1,ports,nominal,3,Energia solar,200,valid,51.9393
+1,ports,nominal,4,Energia solar,200,valid,48.0122
+1,ports,nominal,5,Energia solar,200,valid,51.9908
+1,ports,nominal,6,Energia solar,200,valid,51.9646
+1,ports,nominal,7,Energia solar,200,valid,51.9386
+1,ports,nominal,8,Energia solar,200,valid,52.0097
+1,ports,nominal,9,Energia solar,200,valid,51.9266
+1,ports,rate_limit,0,Energia solar,502,upstream_rate_limit,43.9635
+1,ports,rate_limit,1,Energia solar,502,upstream_rate_limit,43.9894
+1,ports,rate_limit,2,Fotossíntese,502,upstream_rate_limit,43.9139
+1,ports,rate_limit,3,Energia solar,502,upstream_rate_limit,43.9127
+1,ports,rate_limit,4,Energia solar,502,upstream_rate_limit,43.9576
+1,ports,rate_limit,5,Energia solar,502,upstream_rate_limit,43.9711
+1,ports,rate_limit,6,Energia solar,502,upstream_rate_limit,44.0056
+1,ports,rate_limit,7,Energia solar,502,upstream_rate_limit,43.9498
+1,ports,rate_limit,8,Energia solar,502,upstream_rate_limit,43.979
+1,ports,rate_limit,9,Energia solar,502,upstream_rate_limit,44.0281
+1,ports,malformed,0,Energia solar,502,upstream_schema,44.0111
+1,ports,malformed,1,Energia solar,502,upstream_schema,43.9
+1,ports,malformed,2,Fotossíntese,502,upstream_schema,43.9862
+1,ports,malformed,3,Energia solar,502,upstream_schema,43.937
+1,ports,malformed,4,Energia solar,502,upstream_schema,47.9825
+1,ports,malformed,5,Energia solar,502,upstream_schema,47.8796
+1,ports,malformed,6,Energia solar,502,upstream_schema,43.9907
+1,ports,malformed,7,Energia solar,502,upstream_schema,43.971
+1,ports,malformed,8,Energia solar,502,upstream_schema,43.996
+1,ports,malformed,9,Energia solar,502,upstream_schema,43.9956
+1,ports,timeout,0,Energia solar,504,upstream_timeout,244.0868
+1,ports,timeout,1,Energia solar,504,upstream_timeout,247.921
+1,ports,timeout,2,Fotossíntese,504,upstream_timeout,243.9017
+1,ports,timeout,3,Energia solar,504,upstream_timeout,244.0187
+1,ports,timeout,4,Energia solar,504,upstream_timeout,248.0
+1,ports,timeout,5,Energia solar,504,upstream_timeout,248.0329
+1,ports,timeout,6,Energia solar,504,upstream_timeout,247.8964
+1,ports,timeout,7,Energia solar,504,upstream_timeout,248.0434
+1,ports,timeout,8,Energia solar,504,upstream_timeout,247.8877
+1,ports,timeout,9,Energia solar,504,upstream_timeout,243.9291
+2,ports,nominal,0,Fotossíntese,200,valid,51.9693
+2,ports,nominal,1,Fotossíntese,200,valid,47.9823
+2,ports,nominal,2,Energia solar,200,valid,47.9562
+2,ports,nominal,3,Fotossíntese,200,valid,48.051
+2,ports,nominal,4,Fotossíntese,200,valid,51.9432
+2,ports,nominal,5,Fotossíntese,200,valid,52.0194
+2,ports,nominal,6,Ciclo da água,200,valid,51.9777
+2,ports,nominal,7,Ciclo da água,200,valid,51.9609
+2,ports,nominal,8,Energia solar,200,valid,51.9456
+2,ports,nominal,9,Ciclo da água,200,valid,51.967
+2,ports,rate_limit,0,Fotossíntese,502,upstream_rate_limit,44.0226
+2,ports,rate_limit,1,Fotossíntese,502,upstream_rate_limit,43.9009
+2,ports,rate_limit,2,Energia solar,502,upstream_rate_limit,47.9701
+2,ports,rate_limit,3,Fotossíntese,502,upstream_rate_limit,43.9916
+2,ports,rate_limit,4,Fotossíntese,502,upstream_rate_limit,44.0041
+2,ports,rate_limit,5,Fotossíntese,502,upstream_rate_limit,43.8831
+2,ports,rate_limit,6,Ciclo da água,502,upstream_rate_limit,44.0491
+2,ports,rate_limit,7,Ciclo da água,502,upstream_rate_limit,43.9399
+2,ports,rate_limit,8,Energia solar,502,upstream_rate_limit,43.9572
+2,ports,rate_limit,9,Ciclo da água,502,upstream_rate_limit,44.0497
+2,ports,malformed,0,Fotossíntese,502,upstream_schema,43.9864
+2,ports,malformed,1,Fotossíntese,502,upstream_schema,43.9844
+2,ports,malformed,2,Energia solar,502,upstream_schema,43.8968
+2,ports,malformed,3,Fotossíntese,502,upstream_schema,48.0069
+2,ports,malformed,4,Fotossíntese,502,upstream_schema,43.9387
+2,ports,malformed,5,Fotossíntese,502,upstream_schema,43.9525
+2,ports,malformed,6,Ciclo da água,502,upstream_schema,48.0246
+2,ports,malformed,7,Ciclo da água,502,upstream_schema,43.9649
+2,ports,malformed,8,Energia solar,502,upstream_schema,43.9288
+2,ports,malformed,9,Ciclo da água,502,upstream_schema,44.0511
+2,ports,timeout,0,Fotossíntese,504,upstream_timeout,247.906
+2,ports,timeout,1,Fotossíntese,504,upstream_timeout,243.9881
+2,ports,timeout,2,Energia solar,504,upstream_timeout,243.9926
+2,ports,timeout,3,Fotossíntese,504,upstream_timeout,243.9389
+2,ports,timeout,4,Fotossíntese,504,upstream_timeout,244.0011
+2,ports,timeout,5,Fotossíntese,504,upstream_timeout,243.9761
+2,ports,timeout,6,Ciclo da água,504,upstream_timeout,243.923
+2,ports,timeout,7,Ciclo da água,504,upstream_timeout,244.0446
+2,ports,timeout,8,Energia solar,504,upstream_timeout,247.9753
+2,ports,timeout,9,Ciclo da água,504,upstream_timeout,247.9847
+2,direct,nominal,0,Fotossíntese,200,valid,51.9509
+2,direct,nominal,1,Fotossíntese,200,valid,51.9285
+2,direct,nominal,2,Energia solar,200,valid,51.9681
+2,direct,nominal,3,Fotossíntese,200,valid,52.0416
+2,direct,nominal,4,Fotossíntese,200,valid,51.9496
+2,direct,nominal,5,Fotossíntese,200,valid,51.9067
+2,direct,nominal,6,Ciclo da água,200,valid,52.0284
+2,direct,nominal,7,Ciclo da água,200,valid,51.9848
+2,direct,nominal,8,Energia solar,200,valid,52.1388
+2,direct,nominal,9,Ciclo da água,200,valid,51.7914
+2,direct,rate_limit,0,Fotossíntese,502,upstream_rate_limit,43.8846
+2,direct,rate_limit,1,Fotossíntese,502,upstream_rate_limit,44.0148
+2,direct,rate_limit,2,Energia solar,502,upstream_rate_limit,43.9784
+2,direct,rate_limit,3,Fotossíntese,502,upstream_rate_limit,43.9723
+2,direct,rate_limit,4,Fotossíntese,502,upstream_rate_limit,43.97
+2,direct,rate_limit,5,Fotossíntese,502,upstream_rate_limit,44.0116
+2,direct,rate_limit,6,Ciclo da água,502,upstream_rate_limit,43.9808
+2,direct,rate_limit,7,Ciclo da água,502,upstream_rate_limit,44.2798
+2,direct,rate_limit,8,Energia solar,502,upstream_rate_limit,51.6633
+2,direct,rate_limit,9,Ciclo da água,502,upstream_rate_limit,47.9527
+2,direct,malformed,0,Fotossíntese,502,upstream_schema,43.9735
+2,direct,malformed,1,Fotossíntese,502,upstream_schema,48.007
+2,direct,malformed,2,Energia solar,502,upstream_schema,43.8744
+2,direct,malformed,3,Fotossíntese,502,upstream_schema,43.9742
+2,direct,malformed,4,Fotossíntese,502,upstream_schema,44.0431
+2,direct,malformed,5,Fotossíntese,502,upstream_schema,43.8821
+2,direct,malformed,6,Ciclo da água,502,upstream_schema,44.0006
+2,direct,malformed,7,Ciclo da água,502,upstream_schema,43.9426
+2,direct,malformed,8,Energia solar,502,upstream_schema,44.0154
+2,direct,malformed,9,Ciclo da água,502,upstream_schema,43.9756
+2,direct,timeout,0,Fotossíntese,504,upstream_timeout,244.027
+2,direct,timeout,1,Fotossíntese,504,upstream_timeout,243.8953
+2,direct,timeout,2,Energia solar,504,upstream_timeout,243.9876
+2,direct,timeout,3,Fotossíntese,504,upstream_timeout,247.967
+2,direct,timeout,4,Fotossíntese,504,upstream_timeout,247.9789
+2,direct,timeout,5,Fotossíntese,504,upstream_timeout,247.9336
+2,direct,timeout,6,Ciclo da água,504,upstream_timeout,244.0256
+2,direct,timeout,7,Ciclo da água,504,upstream_timeout,248.001
+2,direct,timeout,8,Energia solar,504,upstream_timeout,247.856
+2,direct,timeout,9,Ciclo da água,504,upstream_timeout,247.9837

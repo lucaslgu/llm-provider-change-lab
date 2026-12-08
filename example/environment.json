@@ -1,0 +1,32 @@
+{
+  "utc": "2026-12-08T04:36:54.566037+00:00",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "packages": {
+    "fastapi": "0.141.1",
+    "httpx": "0.28.1",
+    "uvicorn": "0.52.1",
+    "pydantic": "2.13.4"
+  },
+  "engine": "python",
+  "tests": "unittest",
+  "repetitions": 2,
+  "requests_per_cell": 10,
+  "warmup_per_cell": 2,
+  "vus": 1,
+  "seed": 701,
+  "upstream_timeout_seconds": 0.2,
+  "retries": 0,
+  "simulator_nominal_delay_seconds": 0.005,
+  "simulator_timeout_delay_seconds": 0.65,
+  "order": [
+    [
+      "direct",
+      "ports"
+    ],
+    [
+      "ports",
+      "direct"
+    ]
+  ]
+}
